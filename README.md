@@ -7,3 +7,7 @@ Keep changes small. Notes stay in this README.
 ## Notes
 
 Timeouts are in milliseconds.
+
+## Tests
+
+No CI. Run whatever is in `scripts/` locally.
